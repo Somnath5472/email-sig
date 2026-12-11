@@ -1,0 +1,398 @@
+{
+ "windows": [
+  {
+   "id": "intersec-teaser",
+   "camp": "intersec",
+   "aud": "ALL",
+   "start": "2026-12-10",
+   "end": "2026-12-20",
+   "file": "2026-12-10_intersec-teaser_all.png",
+   "link": "@INTERSEC"
+  },
+  {
+   "id": "christmas",
+   "camp": "greeting",
+   "aud": "ALL",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "file": "2026-12-21_christmas_all.png",
+   "link": ""
+  },
+  {
+   "id": "new-year",
+   "camp": "greeting",
+   "aud": "ALL",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "file": "2026-12-28_new-year_all.png",
+   "link": ""
+  },
+  {
+   "id": "intersec-live",
+   "camp": "intersec",
+   "aud": "UAE",
+   "start": "2027-01-04",
+   "end": "2027-01-14",
+   "file": "2027-01-04_intersec-live_uae.png",
+   "link": "@INTERSEC"
+  },
+  {
+   "id": "sankranti-pongal",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-01-13",
+   "end": "2027-01-16",
+   "file": "2027-01-13_sankranti-pongal_india.png",
+   "link": ""
+  },
+  {
+   "id": "intersec-followup",
+   "camp": "intersec",
+   "aud": "ALL",
+   "start": "2027-01-17",
+   "end": "2027-01-23",
+   "file": "2027-01-17_intersec-followup_all.png",
+   "link": "@INTERSEC"
+  },
+  {
+   "id": "republic-day",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-01-24",
+   "end": "2027-01-27",
+   "file": "2027-01-24_republic-day_india.png",
+   "link": ""
+  },
+  {
+   "id": "liveness",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-01-28",
+   "end": "2027-02-06",
+   "file": "2027-01-28_liveness_all.png",
+   "link": "https://fortunaglobals.com/face-recognition-attendance-system/"
+  },
+  {
+   "id": "ramadan-kareem",
+   "camp": "greeting",
+   "aud": "UAE",
+   "start": "2027-02-07",
+   "end": "2027-02-14",
+   "file": "2027-02-07_ramadan-kareem_uae.png",
+   "link": ""
+  },
+  {
+   "id": "timelybio-w1",
+   "camp": "timelybio-drive",
+   "aud": "INDIA",
+   "start": "2027-02-07",
+   "end": "2027-02-12",
+   "file": "2027-02-07_timelybio-w1_india.png",
+   "link": "@TIMELYBIO"
+  },
+  {
+   "id": "timelybio-w2",
+   "camp": "timelybio-drive",
+   "aud": "INDIA",
+   "start": "2027-02-13",
+   "end": "2027-02-18",
+   "file": "2027-02-13_timelybio-w2_india.png",
+   "link": "@TIMELYBIO"
+  },
+  {
+   "id": "timelybio-w3",
+   "camp": "timelybio-drive",
+   "aud": "INDIA",
+   "start": "2027-02-19",
+   "end": "2027-02-24",
+   "file": "2027-02-19_timelybio-w3_india.png",
+   "link": "@TIMELYBIO"
+  },
+  {
+   "id": "timelybio-w4",
+   "camp": "timelybio-drive",
+   "aud": "INDIA",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "file": "2027-02-25_timelybio-w4_india.png",
+   "link": "@TIMELYBIO"
+  },
+  {
+   "id": "ramadan-rosters",
+   "camp": "product",
+   "aud": "UAE",
+   "start": "2027-02-15",
+   "end": "2027-03-07",
+   "file": "2027-02-15_ramadan-rosters_uae.png",
+   "link": "https://fortunaglobals.com/cloud-based-attendance-management-system/"
+  },
+  {
+   "id": "contract-labour",
+   "camp": "product",
+   "aud": "INDIA",
+   "start": "2027-03-01",
+   "end": "2027-03-07",
+   "file": "2027-03-01_contract-labour_india.png",
+   "link": "https://fortunaglobals.com/contract-labour-management-system/"
+  },
+  {
+   "id": "eid-al-fitr",
+   "camp": "greeting",
+   "aud": "ALL",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "file": "2027-03-08_eid-al-fitr_all.png",
+   "link": ""
+  },
+  {
+   "id": "fy-close",
+   "camp": "timelybio-fy",
+   "aud": "INDIA",
+   "start": "2027-03-13",
+   "end": "2027-03-19",
+   "file": "2027-03-13_fy-close_india.png",
+   "link": "@TIMELYBIO"
+  },
+  {
+   "id": "holi",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-03-20",
+   "end": "2027-03-23",
+   "file": "2027-03-20_holi_india.png",
+   "link": ""
+  },
+  {
+   "id": "foundation-day",
+   "camp": "milestone",
+   "aud": "ALL",
+   "start": "2027-03-24",
+   "end": "2027-03-27",
+   "file": "2027-03-24_foundation-day_all.png",
+   "link": ""
+  },
+  {
+   "id": "new-fy-partners",
+   "camp": "proof",
+   "aud": "INDIA",
+   "start": "2027-03-28",
+   "end": "2027-04-04",
+   "file": "2027-03-28_new-fy-partners_india.png",
+   "link": "https://fortunaglobals.com/biometric-hardware-partner-program/"
+  },
+  {
+   "id": "ugadi",
+   "camp": "greeting",
+   "aud": "SOUTH",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "file": "2027-04-05_ugadi_south.png",
+   "link": ""
+  },
+  {
+   "id": "labour-day",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-04-28",
+   "end": "2027-05-02",
+   "file": "2027-04-28_labour-day_all.png",
+   "link": "https://fortunaglobals.com/contract-labour-management-system/"
+  },
+  {
+   "id": "eid-al-adha",
+   "camp": "greeting",
+   "aud": "ALL",
+   "start": "2027-05-15",
+   "end": "2027-05-19",
+   "file": "2027-05-15_eid-al-adha_all.png",
+   "link": ""
+  },
+  {
+   "id": "construction",
+   "camp": "industry",
+   "aud": "ALL",
+   "start": "2027-05-20",
+   "end": "2027-06-05",
+   "file": "2027-05-20_construction_all.png",
+   "link": "https://fortunaglobals.com/construction-site-attendance/"
+  },
+  {
+   "id": "back-to-school-in",
+   "camp": "industry",
+   "aud": "INDIA",
+   "start": "2027-06-01",
+   "end": "2027-06-14",
+   "file": "2027-06-01_back-to-school-in_india.png",
+   "link": "https://fortunaglobals.com/school-attendance-system/"
+  },
+  {
+   "id": "hijri-new-year",
+   "camp": "greeting",
+   "aud": "UAE",
+   "start": "2027-06-06",
+   "end": "2027-06-08",
+   "file": "2027-06-06_hijri-new-year_uae.png",
+   "link": ""
+  },
+  {
+   "id": "midday-break",
+   "camp": "industry",
+   "aud": "UAE",
+   "start": "2027-06-15",
+   "end": "2027-07-04",
+   "file": "2027-06-15_midday-break_uae.png",
+   "link": "https://fortunaglobals.com/construction-site-attendance/"
+  },
+  {
+   "id": "developers-api",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-07-05",
+   "end": "2027-07-25",
+   "file": "2027-07-05_developers-api_all.png",
+   "link": "https://fortunaglobals.com/biometric-device-api-integration/"
+  },
+  {
+   "id": "canteen",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-07-26",
+   "end": "2027-08-11",
+   "file": "2027-07-26_canteen_all.png",
+   "link": "https://fortunaglobals.com/canteen-management-system/"
+  },
+  {
+   "id": "independence-day",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-08-12",
+   "end": "2027-08-16",
+   "file": "2027-08-12_independence-day_india.png",
+   "link": ""
+  },
+  {
+   "id": "prophets-birthday",
+   "camp": "greeting",
+   "aud": "UAE",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "file": "2027-08-13_prophets-birthday_uae.png",
+   "link": ""
+  },
+  {
+   "id": "visitor",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-08-17",
+   "end": "2027-09-02",
+   "file": "2027-08-17_visitor_all.png",
+   "link": "https://fortunaglobals.com/visitor-management-system/"
+  },
+  {
+   "id": "ganesh",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "file": "2027-09-03_ganesh_india.png",
+   "link": ""
+  },
+  {
+   "id": "teachers-day",
+   "camp": "industry",
+   "aud": "ALL",
+   "start": "2027-09-06",
+   "end": "2027-09-10",
+   "file": "2027-09-06_teachers-day_all.png",
+   "link": "https://fortunaglobals.com/school-attendance-system/"
+  },
+  {
+   "id": "onam",
+   "camp": "greeting",
+   "aud": "SOUTH",
+   "start": "2027-09-11",
+   "end": "2027-09-13",
+   "file": "2027-09-11_onam_south.png",
+   "link": ""
+  },
+  {
+   "id": "vision-x",
+   "camp": "product",
+   "aud": "ALL",
+   "start": "2027-09-14",
+   "end": "2027-09-30",
+   "file": "2027-09-14_vision-x_all.png",
+   "link": "https://fortunaglobals.com/vision-x-cctv-attendance-system/"
+  },
+  {
+   "id": "gated-communities",
+   "camp": "industry",
+   "aud": "INDIA",
+   "start": "2027-10-01",
+   "end": "2027-10-05",
+   "file": "2027-10-01_gated-communities_india.png",
+   "link": "https://fortunaglobals.com/gated-community-access-control-system/"
+  },
+  {
+   "id": "durga-puja",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-10-06",
+   "end": "2027-10-10",
+   "file": "2027-10-06_durga-puja_india.png",
+   "link": ""
+  },
+  {
+   "id": "festive-peak",
+   "camp": "industry",
+   "aud": "INDIA",
+   "start": "2027-10-11",
+   "end": "2027-10-26",
+   "file": "2027-10-11_festive-peak_india.png",
+   "link": "https://fortunaglobals.com/face-recognition-attendance-system/"
+  },
+  {
+   "id": "diwali",
+   "camp": "greeting",
+   "aud": "ALL",
+   "start": "2027-10-27",
+   "end": "2027-11-01",
+   "file": "2027-10-27_diwali_all.png",
+   "link": ""
+  },
+  {
+   "id": "customers-20k",
+   "camp": "proof",
+   "aud": "ALL",
+   "start": "2027-11-02",
+   "end": "2027-11-12",
+   "file": "2027-11-02_customers-20k_all.png",
+   "link": "https://www.fortunaglobals.com/"
+  },
+  {
+   "id": "guru-nanak",
+   "camp": "greeting",
+   "aud": "INDIA",
+   "start": "2027-11-13",
+   "end": "2027-11-14",
+   "file": "2027-11-13_guru-nanak_india.png",
+   "link": ""
+  },
+  {
+   "id": "field-staff",
+   "camp": "timelybio-field",
+   "aud": "ALL",
+   "start": "2027-11-15",
+   "end": "2027-11-30",
+   "file": "2027-11-15_field-staff_all.png",
+   "link": "@TIMELYBIO"
+  }
+ ],
+ "default": {
+  "id": "default",
+  "camp": "evergreen",
+  "aud": "ALL",
+  "file": "default_evergreen_all.png",
+  "link": "https://www.fortunaglobals.com/"
+ }
+}
